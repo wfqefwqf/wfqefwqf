@@ -23,34 +23,34 @@
   <!-- Stacked Language Progress Bar -->
   <rect x="26" y="60" width="408" height="11" rx="5.5" fill="#1e293b"/>
   <g clip-path="url(#barClip)">
-    <rect x="26.00" y="60" width="171.11" height="11" fill="#3178c6"/>
-    <rect x="197.11" y="60" width="79.10" height="11" fill="#3572A5"/>
-    <rect x="276.21" y="60" width="52.13" height="11" fill="#f1e05a"/>
-    <rect x="328.34" y="60" width="45.50" height="11" fill="#A8B9CC"/>
-    <rect x="373.84" y="60" width="40.12" height="11" fill="#563d7c"/>
-    <rect x="413.97" y="60" width="20.03" height="11" fill="#e34c26"/>
+    <rect x="26.00" y="60" width="169.81" height="11" fill="#3178c6"/>
+    <rect x="195.81" y="60" width="81.59" height="11" fill="#3572A5"/>
+    <rect x="277.40" y="60" width="51.74" height="11" fill="#f1e05a"/>
+    <rect x="329.14" y="60" width="45.16" height="11" fill="#A8B9CC"/>
+    <rect x="374.30" y="60" width="39.82" height="11" fill="#563d7c"/>
+    <rect x="414.12" y="60" width="19.88" height="11" fill="#e34c26"/>
   </g>
 
   <!-- 2-Column Language Breakdown -->
   <g transform="translate(26, 104)">
     <circle cx="6" cy="-4" r="5" fill="#3178c6"/>
     <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">TypeScript</text>
-    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">41.9%</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">41.6%</text>
   </g>
   <g transform="translate(234, 104)">
     <circle cx="6" cy="-4" r="5" fill="#3572A5"/>
     <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">Python</text>
-    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">19.4%</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">20.0%</text>
   </g>
   <g transform="translate(26, 134)">
     <circle cx="6" cy="-4" r="5" fill="#f1e05a"/>
     <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">JavaScript</text>
-    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">12.8%</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">12.7%</text>
   </g>
   <g transform="translate(234, 134)">
     <circle cx="6" cy="-4" r="5" fill="#A8B9CC"/>
     <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">C</text>
-    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">11.2%</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">11.1%</text>
   </g>
   <g transform="translate(26, 164)">
     <circle cx="6" cy="-4" r="5" fill="#563d7c"/>
