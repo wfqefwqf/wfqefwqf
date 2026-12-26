@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 210" width="460" height="210">
+  <defs>
+    <linearGradient id="cardBgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="26" y="60" width="408" height="11" rx="5.5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+  </style>
+
+  <rect x="1" y="1" width="458" height="208" rx="12" fill="url(#cardBgL)" stroke="#1e3a5f" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="26" y="34" class="sans" font-size="15.5" font-weight="700" fill="#38bdf8">Most Used Languages 🧰✨</text>
+  <text x="434" y="33" text-anchor="end" class="mono" font-size="10" fill="#64748b">AVIONICS // CODE</text>
+  <line x1="26" y1="46" x2="434" y2="46" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Stacked Language Progress Bar -->
+  <rect x="26" y="60" width="408" height="11" rx="5.5" fill="#1e293b"/>
+  <g clip-path="url(#barClip)">
+    <rect x="26.00" y="60" width="171.11" height="11" fill="#3178c6"/>
+    <rect x="197.11" y="60" width="79.10" height="11" fill="#3572A5"/>
+    <rect x="276.21" y="60" width="52.13" height="11" fill="#f1e05a"/>
+    <rect x="328.34" y="60" width="45.50" height="11" fill="#A8B9CC"/>
+    <rect x="373.84" y="60" width="40.12" height="11" fill="#563d7c"/>
+    <rect x="413.97" y="60" width="20.03" height="11" fill="#e34c26"/>
+  </g>
+
+  <!-- 2-Column Language Breakdown -->
+  <g transform="translate(26, 104)">
+    <circle cx="6" cy="-4" r="5" fill="#3178c6"/>
+    <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">TypeScript</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">41.9%</text>
+  </g>
+  <g transform="translate(234, 104)">
+    <circle cx="6" cy="-4" r="5" fill="#3572A5"/>
+    <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">Python</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">19.4%</text>
+  </g>
+  <g transform="translate(26, 134)">
+    <circle cx="6" cy="-4" r="5" fill="#f1e05a"/>
+    <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">JavaScript</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">12.8%</text>
+  </g>
+  <g transform="translate(234, 134)">
+    <circle cx="6" cy="-4" r="5" fill="#A8B9CC"/>
+    <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">C</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">11.2%</text>
+  </g>
+  <g transform="translate(26, 164)">
+    <circle cx="6" cy="-4" r="5" fill="#563d7c"/>
+    <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">CSS</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">9.8%</text>
+  </g>
+  <g transform="translate(234, 164)">
+    <circle cx="6" cy="-4" r="5" fill="#e34c26"/>
+    <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">HTML</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">4.9%</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="26" y="198" class="mono" font-size="9.5" fill="#475569">ORIGINAL REPOS VOLUME: 1.7 MB</text>
+  <text x="434" y="198" text-anchor="end" class="mono" font-size="9.5" fill="#34d399">NYA~ READY 🐾</text>
+</svg>

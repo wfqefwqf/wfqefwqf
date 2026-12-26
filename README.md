@@ -139,8 +139,8 @@ motto      : "下潜得进 Ring-0 内核深海，也飞得上 FL350 万米云端
 ### `0x05` // `TELEMETRY_METRICS` · 飞行遥测与吃豆豆贪吃蛇 📊🐍
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wfqefwqf&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=38bdf8&icon_color=34d399&text_color=cbd5e1&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wfqefwqf&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=38bdf8&text_color=cbd5e1" alt="Top Languages" />
+  <img width="49%" src="./assets/stats.svg" alt="GitHub Stats" />
+  <img width="49%" src="./assets/top-langs.svg" alt="Top Languages" />
 </div>
 
 <div align="center">
