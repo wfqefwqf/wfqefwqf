@@ -23,12 +23,12 @@
   <!-- Stacked Language Progress Bar -->
   <rect x="26" y="60" width="408" height="11" rx="5.5" fill="#1e293b"/>
   <g clip-path="url(#barClip)">
-    <rect x="26.00" y="60" width="167.25" height="11" fill="#3178c6"/>
-    <rect x="193.25" y="60" width="85.80" height="11" fill="#3572A5"/>
-    <rect x="279.05" y="60" width="50.96" height="11" fill="#f1e05a"/>
-    <rect x="330.01" y="60" width="45.19" height="11" fill="#A8B9CC"/>
-    <rect x="375.20" y="60" width="39.22" height="11" fill="#563d7c"/>
-    <rect x="414.42" y="60" width="19.58" height="11" fill="#e34c26"/>
+    <rect x="26.00" y="60" width="167.15" height="11" fill="#3178c6"/>
+    <rect x="193.15" y="60" width="85.74" height="11" fill="#3572A5"/>
+    <rect x="278.89" y="60" width="50.93" height="11" fill="#f1e05a"/>
+    <rect x="329.81" y="60" width="45.42" height="11" fill="#A8B9CC"/>
+    <rect x="375.24" y="60" width="39.20" height="11" fill="#563d7c"/>
+    <rect x="414.43" y="60" width="19.57" height="11" fill="#e34c26"/>
   </g>
 
   <!-- 2-Column Language Breakdown -->
