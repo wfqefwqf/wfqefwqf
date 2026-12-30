@@ -23,19 +23,19 @@
   <!-- Stacked Language Progress Bar -->
   <rect x="26" y="60" width="408" height="11" rx="5.5" fill="#1e293b"/>
   <g clip-path="url(#barClip)">
-    <rect x="26.00" y="60" width="167.15" height="11" fill="#3178c6"/>
-    <rect x="193.15" y="60" width="85.74" height="11" fill="#3572A5"/>
-    <rect x="278.89" y="60" width="50.93" height="11" fill="#f1e05a"/>
-    <rect x="329.81" y="60" width="45.42" height="11" fill="#A8B9CC"/>
-    <rect x="375.24" y="60" width="39.20" height="11" fill="#563d7c"/>
-    <rect x="414.43" y="60" width="19.57" height="11" fill="#e34c26"/>
+    <rect x="26.00" y="60" width="164.86" height="11" fill="#3178c6"/>
+    <rect x="190.86" y="60" width="85.67" height="11" fill="#3572A5"/>
+    <rect x="276.53" y="60" width="50.23" height="11" fill="#f1e05a"/>
+    <rect x="326.76" y="60" width="49.28" height="11" fill="#A8B9CC"/>
+    <rect x="376.04" y="60" width="38.66" height="11" fill="#563d7c"/>
+    <rect x="414.70" y="60" width="19.30" height="11" fill="#e34c26"/>
   </g>
 
   <!-- 2-Column Language Breakdown -->
   <g transform="translate(26, 104)">
     <circle cx="6" cy="-4" r="5" fill="#3178c6"/>
     <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">TypeScript</text>
-    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">41.0%</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">40.4%</text>
   </g>
   <g transform="translate(234, 104)">
     <circle cx="6" cy="-4" r="5" fill="#3572A5"/>
@@ -45,25 +45,25 @@
   <g transform="translate(26, 134)">
     <circle cx="6" cy="-4" r="5" fill="#f1e05a"/>
     <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">JavaScript</text>
-    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">12.5%</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">12.3%</text>
   </g>
   <g transform="translate(234, 134)">
     <circle cx="6" cy="-4" r="5" fill="#A8B9CC"/>
     <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">C</text>
-    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">11.1%</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">12.1%</text>
   </g>
   <g transform="translate(26, 164)">
     <circle cx="6" cy="-4" r="5" fill="#563d7c"/>
     <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">CSS</text>
-    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">9.6%</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">9.5%</text>
   </g>
   <g transform="translate(234, 164)">
     <circle cx="6" cy="-4" r="5" fill="#e34c26"/>
     <text x="18" y="0" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">HTML</text>
-    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">4.8%</text>
+    <text x="192" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">4.7%</text>
   </g>
 
   <!-- Footer -->
-  <text x="26" y="198" class="mono" font-size="9.5" fill="#475569">ORIGINAL REPOS VOLUME: 1.7 MB</text>
+  <text x="26" y="198" class="mono" font-size="9.5" fill="#475569">ORIGINAL REPOS VOLUME: 1.8 MB</text>
   <text x="434" y="198" text-anchor="end" class="mono" font-size="9.5" fill="#34d399">NYA~ READY 🐾</text>
 </svg>
